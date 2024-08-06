@@ -3,7 +3,8 @@
 
 * 1. 자바 설치
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
+
 * 2. 이클립스 설치
 https://www.eclipse.org/downloads/
 
-* 3. 첫번째 예제
+* 3. [첫번째 예제](https://github.com/Simkm-98/24_HRD_JAVA/blob/main/Hello.java)

@@ -9,5 +9,3 @@ https://www.eclipse.org/downloads/
 
 * 3. d2codingfont 
 https://github.com/naver/d2codingfont
-
-* 4. [첫번째 예제](https://github.com/Simkm-98/24_HRD_JAVA/blob/main/20240806/Hello.java)

@@ -28,7 +28,14 @@ https://github.com/naver/d2codingfont
 
 * 1. 조건문
   * if 문
+
+![image](https://github.com/user-attachments/assets/3c216283-c2c3-4d47-9aac-06a0a57b3c77)
+
   * switch 문
+
+![image](https://github.com/user-attachments/assets/5ea4bb4a-d7a3-4cc8-96c2-ee97148ea3a2)
+
+
 * 2. 반복문
   * for 문
   * while 문

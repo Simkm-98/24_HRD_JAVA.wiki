@@ -22,5 +22,14 @@ https://github.com/naver/d2codingfont
   * 예) Scanner scan = new Scanner(System.in)
 
 ## JAVA02
+*코드 실행 흐름 제어
+![image](https://github.com/user-attachments/assets/cbb9b539-c5e0-4e93-9060-ba7a313a1780)
 
 * 1. 조건문
+  * if 문
+  * switch 문
+* 2. 반복문
+  * for 문
+  * while 문
+  * do-while 문
+* 3. break, continue

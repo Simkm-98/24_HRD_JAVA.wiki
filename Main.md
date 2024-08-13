@@ -32,3 +32,6 @@ https://docs.oracle.com/javase/8/docs/api/
 
 * **5. 의존 역전 원칙 (Dependency Inversion Principle)**
 - 의존 관계를 맺을 때 변화하기 쉬운 것 또는 자주 변화하는 것보다는 변화하기 어려운 것, 거의 변화가 없는 것에 의존하라는 것이다. 한마디로 구체적인 클래스보다 인터페이스나 추상 클래스와 관계를 맺으라는 것이다.
+
+refactoring and design-patterns  사이트
+https://refactoring.guru/ko

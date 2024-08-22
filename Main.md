@@ -27,6 +27,7 @@
 - 기존 클래스의 속성과 메서드를 새로운 클래스가 재사용할 수 있게 하는 메커니즘이다.
 - 코드 재사용성을 높이고 계층적 관계를 표현할 수 있다.
 
+![image](https://github.com/user-attachments/assets/919d38c8-65b3-4490-bc5c-551f3cdd6b6e)
 
 * 다형성(Polymorphism):
 
